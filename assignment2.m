@@ -312,3 +312,11 @@ while ~reached
     waypointCommands(end + 1, :) = [odomTime, vlinear, omega];
 end
 end
+
+
+
+% source /opt/ros/jazzy/setup.bash
+% source ~/turtlebot3_ws/install/setup.bash
+% export TURTLEBOT3_MODEL=burger
+% export ROS_DOMAIN_ID=30
+% ros2 launch turtlebot3_gazebo empty_world.launch.py
